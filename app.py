@@ -44,4 +44,8 @@ gr.Interface(
     outputs=gr.Textbox(label="Generated Excuse", lines=3),
     title="Excuse Generator (Fast & Accurate)",
     description="Enter a situation and get a realistic excuse in under 1 minute."
-).launch()
+).launch(
+    inbrowser=True,
+    share=False,
+    show_error=True
+)
